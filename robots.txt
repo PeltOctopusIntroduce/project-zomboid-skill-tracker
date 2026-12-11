@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://peltoctopusintroduce.github.io/project-zomboid-skill-tracker/sitemap.xml
